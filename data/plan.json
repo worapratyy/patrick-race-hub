@@ -172,7 +172,113 @@
           "cue": "Empty the tank."
         }
       ],
-      "rule": "Stretch for 57:xx only if HR stays 166 or lower through km 6 and the Oct 20 recovery run HR was normal. Otherwise run 5:48 and take the sub-58 PR."
+      "rule": "Stretch for 57:xx only if HR stays 166 or lower through km 6 and the Oct 20 recovery run HR was normal. Otherwise run 5:48 and take the sub-58 PR.",
+      "form": {
+        "source": "Garmin FR570 running dynamics",
+        "time": "54:40",
+        "dist": 10.19,
+        "hr": 169,
+        "power": 281,
+        "cad": 164.6,
+        "stride": 112.3,
+        "gct": 266.9,
+        "vo": 9.75,
+        "vr": 8.7,
+        "walkSec": 34,
+        "walks": "2 walks: 22 s at km 6, 12 s at km 9",
+        "km": [
+          {
+            "cad": 167.7,
+            "gct": 264.5,
+            "stride": 109.2,
+            "vo": 9.46,
+            "power": 272,
+            "hr": 151,
+            "km": 1
+          },
+          {
+            "cad": 166.3,
+            "gct": 264.8,
+            "stride": 112.4,
+            "vo": 9.74,
+            "power": 282,
+            "hr": 167,
+            "km": 2
+          },
+          {
+            "cad": 168.0,
+            "gct": 261.0,
+            "stride": 113.5,
+            "vo": 9.67,
+            "power": 283,
+            "hr": 168,
+            "km": 3
+          },
+          {
+            "cad": 166.7,
+            "gct": 263.4,
+            "stride": 114.0,
+            "vo": 9.76,
+            "power": 280,
+            "hr": 170,
+            "km": 4
+          },
+          {
+            "cad": 166.1,
+            "gct": 266.9,
+            "stride": 109.6,
+            "vo": 9.62,
+            "power": 271,
+            "hr": 170,
+            "km": 5
+          },
+          {
+            "cad": 161.5,
+            "gct": 267.9,
+            "stride": 110.7,
+            "vo": 9.71,
+            "power": 276,
+            "hr": 171,
+            "km": 6
+          },
+          {
+            "cad": 162.0,
+            "gct": 272.6,
+            "stride": 109.6,
+            "vo": 9.55,
+            "power": 276,
+            "hr": 172,
+            "km": 7
+          },
+          {
+            "cad": 162.7,
+            "gct": 266.1,
+            "stride": 114.2,
+            "vo": 9.9,
+            "power": 291,
+            "hr": 173,
+            "km": 8
+          },
+          {
+            "cad": 163.5,
+            "gct": 272.7,
+            "stride": 112.1,
+            "vo": 9.77,
+            "power": 281,
+            "hr": 173,
+            "km": 9
+          },
+          {
+            "cad": 162.2,
+            "gct": 268.8,
+            "stride": 117.2,
+            "vo": 10.21,
+            "power": 297,
+            "hr": 175,
+            "km": 10
+          }
+        ]
+      }
     },
     {
       "id": "atm",
@@ -228,7 +334,127 @@
         "Finish: 5:16 for km 10 was the fastest of the race. Kick started too late - start pressing at km 6 next time.",
         "Form: cadence fell from 170 to 165 in km 8-10. Strides on Fridays and the 4x4s at 12.0 km/h target this.",
         "Next: for Pocari the HR target (158-166 to km 15) is what you held today. Trust it - today proved that effort is sustainable."
-      ]
+      ],
+      "form": {
+        "source": "Garmin FR570 running dynamics",
+        "time": "54:38",
+        "dist": 10.09,
+        "hr": 157,
+        "power": 281,
+        "cad": 167.5,
+        "stride": 110.5,
+        "gct": 263.8,
+        "vo": 9.55,
+        "vr": 8.6,
+        "walkSec": 4,
+        "walks": "1 walk: 4 s at km 8",
+        "km": [
+          {
+            "cad": 169.8,
+            "gct": 263.7,
+            "stride": 103.6,
+            "vo": 9.06,
+            "power": 275,
+            "hr": 144,
+            "km": 1
+          },
+          {
+            "cad": 169.7,
+            "gct": 263.0,
+            "stride": 105.4,
+            "vo": 9.18,
+            "power": 285,
+            "hr": 155,
+            "km": 2
+          },
+          {
+            "cad": 168.4,
+            "gct": 261.0,
+            "stride": 111.4,
+            "vo": 9.53,
+            "power": 297,
+            "hr": 157,
+            "km": 3
+          },
+          {
+            "cad": 167.0,
+            "gct": 262.6,
+            "stride": 113.0,
+            "vo": 9.7,
+            "power": 288,
+            "hr": 158,
+            "km": 4
+          },
+          {
+            "cad": 168.1,
+            "gct": 261.5,
+            "stride": 111.9,
+            "vo": 9.57,
+            "power": 284,
+            "hr": 158,
+            "km": 5
+          },
+          {
+            "cad": 168.1,
+            "gct": 263.2,
+            "stride": 109.3,
+            "vo": 9.46,
+            "power": 269,
+            "hr": 159,
+            "km": 6
+          },
+          {
+            "cad": 166.7,
+            "gct": 263.7,
+            "stride": 112.5,
+            "vo": 9.71,
+            "power": 275,
+            "hr": 160,
+            "km": 7
+          },
+          {
+            "cad": 165.3,
+            "gct": 269.6,
+            "stride": 110.7,
+            "vo": 9.63,
+            "power": 270,
+            "hr": 161,
+            "km": 8
+          },
+          {
+            "cad": 165.8,
+            "gct": 265.6,
+            "stride": 112.2,
+            "vo": 9.75,
+            "power": 273,
+            "hr": 160,
+            "km": 9
+          },
+          {
+            "cad": 165.2,
+            "gct": 265.1,
+            "stride": 114.5,
+            "vo": 9.89,
+            "power": 290,
+            "hr": 162,
+            "km": 10
+          }
+        ],
+        "notes": [
+          "Same power (281 W) at 12 bpm less: 1.79 W per beat vs 1.66 (+8%). That is fitness, not technique.",
+          "Cadence still drops in the second half (170 -> 165). Saucony dropped harder (168 -> 161) and ground contact rose to 273 ms there.",
+          "Both finishes were sped up with a longer stride (117 / 114.5 cm) at the lowest cadence. Speed up with quicker steps, not longer ones.",
+          "Walking at water stations: 34 s at Saucony vs 4 s here. Pocari has 6-7 stations - drink on the move.",
+          "Contact time ~264 ms and vertical ratio under 9% are normal for 5:20/km. No need to change them."
+        ],
+        "drills": [
+          "Metronome at 170 spm for the last 2 km of Wed/Thu easy runs",
+          "Quick-feet finish in the last rep of the Dec 8 4x4 and Dec 29 3x3 km",
+          "Drink on the move on every Sunday long run",
+          "Single-leg strength (step-ups, single-leg RDL) on strength days",
+          "Friday strides: light, fast feet"
+        ]
+      }
     },
     {
       "id": "pocari",

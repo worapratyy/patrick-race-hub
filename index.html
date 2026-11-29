@@ -454,6 +454,34 @@ function bestEfforts(){
   const cols=Object.entries(B.items).map(([k,list])=>`<div><p class="eyebrow" style="margin:0">${esc(k)}</p><ol>${list.map(([t,dt])=>{const km={'5K':5,'10K':10,'15K':15,'20K':20,'Half':21.0975}[k];return `<li><b>${hms(t)}</b> <span>${pace(t/km)}/km · ${fmtShort(dt)} · ${esc(lab(dt))}</span></li>`}).join('')}</ol></div>`).join('');
   return `<div class="card" style="margin-top:16px"><p class="eyebrow">Best efforts · top 5 per distance · updated ${fmtShort(B.updated)}</p><div class="be">${cols}</div><p class="note">${esc(B.source)}.</p></div>`;
 }
+/* form: latest race vs previous race with Garmin running dynamics */
+function formCard(){
+  const fr=PLAN.races.filter(r=>r.form&&r.date<=TODAY).sort((a,b)=>a.date<b.date?1:-1); if(fr.length<2)return '';
+  const A=fr[0],B=fr[1],a=A.form,b=B.form;
+  const M=[['Watch time','time',null,''],['Distance (GPS)','dist',null,' km'],['Avg HR','hr',-1,' bpm'],['Avg power','power',1,' W'],['Power per beat','ppb',1,' W/bpm'],['Cadence','cad',1,' spm'],['Stride length','stride',null,' cm'],['Ground contact','gct',-1,' ms'],['Vertical oscillation','vo',-1,' cm'],['Vertical ratio','vr',-1,'%'],['Walking','walkSec',-1,' s']];
+  a.ppb=+(a.power/a.hr).toFixed(2); b.ppb=+(b.power/b.hr).toFixed(2);
+  const rows=M.map(([l,k,dir,u])=>{const x=a[k],y=b[k];let dl='',cls='';
+    if(typeof x==='number'&&typeof y==='number'){const df=+(x-y).toFixed(2);dl=(df>0?'+':'')+df+u;if(dir&&df!==0)cls=(df*dir>0)?'ok':'slow';}
+    return `<tr><td>${l}</td><td class="n">${esc(y)}${typeof y==='number'?u:''}</td><td class="n">${esc(x)}${typeof x==='number'?u:''}</td><td class="n ${cls}">${dl}</td></tr>`}).join('');
+  const kmRows=a.km.map((k,i)=>{const p=b.km[i]||{};return `<tr><td class="n">${k.km}</td><td class="n">${p.cad??'-'}</td><td class="n">${k.cad}</td><td class="n">${p.gct??'-'}</td><td class="n">${k.gct}</td><td class="n">${p.stride??'-'}</td><td class="n">${k.stride}</td><td class="n">${p.hr??'-'}</td><td class="n">${k.hr}</td></tr>`}).join('');
+  // cadence chart, two series
+  const W=640,H=200,L=38,R=12,T=12,Bt=26,all=[...a.km,...b.km].map(k=>k.cad),lo=Math.floor(Math.min(...all)-2),hi=Math.ceil(Math.max(...all)+2);
+  const X=i=>L+i*(W-L-R)/(a.km.length-1),Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-Bt);
+  let g='';for(let v=lo;v<=hi;v+=2)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+  a.km.forEach((k,i)=>g+=`<text x="${X(i)}" y="${H-6}" text-anchor="middle">${k.km}</text>`);
+  g+=`<line x1="${L}" x2="${W-R}" y1="${Y(168)}" y2="${Y(168)}" stroke="var(--ok)" stroke-dasharray="4 4"/><text x="${W-R}" y="${Y(168)-5}" text-anchor="end" style="fill:var(--ok)">target 168</text>`;
+  const line=(ks,c)=>`<polyline fill="none" stroke="${c}" stroke-width="2.4" points="${ks.map((k,i)=>X(i)+','+Y(k.cad)).join(' ')}"/>`+ks.map((k,i)=>`<circle cx="${X(i)}" cy="${Y(k.cad)}" r="3.5" fill="${c}"><title>km ${k.km}: ${k.cad} spm</title></circle>`).join('');
+  g+=line(b.km,'var(--sau)')+line(a.km,'var(--accent)');
+  return `<div class="card" style="margin-top:16px"><p class="eyebrow">Form · ${esc(A.short)} vs ${esc(B.short)} · ${esc(a.source)}</p>
+    <div class="grid g2"><div><div class="tscroll"><table class="cmp"><tr><th>Metric</th><th>${esc(B.short)}</th><th>${esc(A.short)}</th><th>Change</th></tr>${rows}</table></div>
+      <p class="note">${esc(B.short)}: ${esc(b.walks)}. ${esc(A.short)}: ${esc(a.walks)}.</p></div>
+    <div><p class="eyebrow" style="margin:0">Cadence by km</p><div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img">${g}</svg></div>
+      <div class="legend"><span><span class="sw" style="background:var(--accent)"></span>${esc(A.short)}</span><span><span class="sw" style="background:var(--sau)"></span>${esc(B.short)}</span></div></div></div>
+    <details style="margin-top:12px"><summary class="eyebrow" style="cursor:pointer">Per-km form table</summary><div class="tscroll"><table><tr><th>km</th><th colspan="2">Cadence</th><th colspan="2">Contact ms</th><th colspan="2">Stride cm</th><th colspan="2">HR</th></tr>
+      <tr><th></th><th>${esc(B.short)}</th><th>${esc(A.short)}</th><th>${esc(B.short)}</th><th>${esc(A.short)}</th><th>${esc(B.short)}</th><th>${esc(A.short)}</th><th>${esc(B.short)}</th><th>${esc(A.short)}</th></tr>${kmRows}</table></div></details>
+    ${a.notes?`<p class="eyebrow" style="margin-top:14px">What the numbers say</p><ul class="lessons">${a.notes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+    ${a.drills?`<p class="eyebrow" style="margin-top:14px">Work on before the next race</p><ul class="lessons">${a.drills.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`;
+}
 function renderRace(){
   const lastRace=PLAN.races.filter(r=>r.date<=TODAY&&runsOn(r.date).length).sort((a,b)=>a.date<b.date?1:-1)[0];
   const review=lastRace?raceReview(lastRace):'';
@@ -463,7 +491,7 @@ function renderRace(){
     <div class="kv"><div><small>Goal A</small><b>${esc(r.goalA)}</b></div><div><small>Goal B</small><b>${esc(r.goalB)}</b></div></div>
     <div class="tscroll"><table><tr><th>km</th><th>Pace</th><th>HR</th><th>Cue</th></tr>${r.plan.map(p=>`<tr><td class="n">${p.km}</td><td class="n">${p.pace}</td><td class="n">${p.hr}</td><td>${esc(p.cue)}</td></tr>`).join('')}</table></div>
     <p class="why">${esc(r.rule)}</p></div>`).join('');
-  $('#tab-race').innerHTML=`${review}${bestEfforts()}<p class="eyebrow" style="margin-top:22px">Race plans</p><div class="grid g2 even">${races}</div>
+  $('#tab-race').innerHTML=`${review}${formCard()}${bestEfforts()}<p class="eyebrow" style="margin-top:22px">Race plans</p><div class="grid g2 even">${races}</div>
   <div class="grid g2" style="margin-top:16px">
     <div class="card"><p class="eyebrow">Heart-rate zones · ${esc(PLAN.athlete.zoneSource)}</p><div class="tscroll"><table class="zt"><tr><th>Zone</th><th>bpm</th><th>Use</th></tr>
       ${ZONES.map(z=>`<tr><td><span class="sw" style="background:${zcol[z.z]}"></span>${z.z} ${z.name}</td><td class="n">${z.lo?z.lo+'-'+z.hi:'up to '+z.hi}</td><td>${esc(z.use)}</td></tr>`).join('')}</table></div></div>
