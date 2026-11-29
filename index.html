@@ -114,6 +114,11 @@ details[open]>summary .chev{transform:rotate(90deg)}
 @media(max-width:700px){.row{grid-template-columns:70px 1fr}.row .act,.row .vd{grid-column:2}}
 .chart svg{width:100%;height:auto;display:block}
 .chart text{font:13px var(--mono);fill:var(--ink3)}
+.cmp td.ok{color:var(--ok)} .cmp td.slow{color:var(--bad)} .cmp td.fast{color:var(--warn)} .cmp td.lo{color:var(--warn)}
+.be{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.be ol{margin:6px 0 0;padding-left:20px;font-size:13px} .be li{margin:3px 0} .be li b{font:500 14px var(--mono)} .be li span{color:var(--ink3);font-size:12px;display:block}
+.be li:first-child b{color:var(--accent)}
+.lessons{margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)} .lessons li{margin:5px 0}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin-top:8px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 .note{font-size:13px;color:var(--ink2);margin:10px 0 0}
@@ -212,8 +217,9 @@ function verdict(date){
     const dr=t==='long'?drift(r):null;
     const dtxt=dr!=null?' HR drift first half to second half: '+(dr>0?'+':'')+dr.toFixed(1)+' bpm'+(dr>8?' (too much - started too fast or too hot).':'.'):'';
     if(evalHr==null)return {cls:'p-na',label:'No HR'};
-    if(evalHr<=151)return {cls:'p-ok',label:'On target',detail:'Easy HR held: '+evalHr.toFixed(0)+' bpm '+scope+', cap 151.'+dtxt};
-    if(evalHr<=155)return {cls:'p-warn',label:'Slightly hot',detail:evalHr.toFixed(0)+' bpm '+scope+' - just over the 151 cap. Slow the pace 10-15 s/km next time.'+dtxt};
+    const cap=ZONES[1].hi;
+    if(evalHr<=cap)return {cls:'p-ok',label:'On target',detail:'Easy HR held: '+evalHr.toFixed(0)+' bpm '+scope+', cap '+cap+'.'+dtxt};
+    if(evalHr<=cap+4)return {cls:'p-warn',label:'Slightly hot',detail:evalHr.toFixed(0)+' bpm '+scope+' - just over the '+cap+' cap. Slow the pace 10-15 s/km next time.'+dtxt};
     return {cls:'p-bad',label:'Too hard',detail:evalHr.toFixed(0)+' bpm '+scope+' is Z3. This easy day became a medium-hard day, which eats into the next quality session.'+dtxt};
   }
   if(t==='tempo'){
@@ -224,9 +230,8 @@ function verdict(date){
     return {cls:'p-bad',label:'Quality missed',detail:d};
   }
   if(t==='race'){
-    const tot=r.dist*secs(r.pM,r.pS)*10/r.dist; const t10=secs(r.pM,r.pS)*10;
-    const race=PLAN.races.find(x=>x.date===date);
-    return {cls:t10<=54*60?'p-ok':t10<=54*60+39?'p-ok':t10<=56*60?'p-warn':'p-bad',label:'10K est '+hms(t10),detail:race?('Goal A '+race.goalA+', B '+race.goalB+'.'):''};
+    const race=PLAN.races.find(x=>x.date===date); const tot=secs(r.pM,r.pS)*r.dist;
+    return {cls:'p-acc',label:'Race '+hms(tot)+' (watch)',detail:race?('Goal A '+race.goalA+'. Goal B '+race.goalB+'.'):''};
   }
   return {cls:'p-na',label:'Logged'};
 }
@@ -421,13 +426,44 @@ function renderPlan(){
 }
 
 /* ---------- render: race & zones ---------- */
+/* plan vs actual for a past race, from Strava km splits */
+const toS=t=>{const m=String(t).match(/(\d+):(\d\d)/);return m?secs(+m[1],+m[2]):null};
+function paceRange(p){const m=String(p).match(/(\d+:\d\d)(?:\s*-\s*(\d+:\d\d))?/);if(!m)return null;const a=toS(m[1]),b=m[2]?toS(m[2]):a;return [Math.min(a,b),Math.max(a,b)]}
+function hrRange(h){h=String(h);let m=h.match(/(\d+)\s*-\s*(\d+)/);if(m)return [+m[1],+m[2]];m=h.match(/(?:up to|under)\s*(\d+)/);if(m)return [0,+m[1]];m=h.match(/(\d+)\+/);if(m)return [+m[1],999];return null}
+function segActual(splits,km){const m=String(km).match(/([\d.]+)(?:\s*-\s*([\d.]+))?/);const a=+m[1],b=m[2]?+m[2]:a;
+  const ss=splits.filter(x=>x.km>=Math.floor(a)&&x.km<=Math.ceil(b)&&x.dist>=0.5);if(!ss.length)return null;
+  const d=ss.reduce((t,x)=>t+x.dist,0),t=ss.reduce((t,x)=>t+x.dist*secs(x.pM,x.pS),0),hs=ss.filter(x=>x.hr);
+  return {pace:t/d,hr:hs.length?hs.reduce((t,x)=>t+x.hr,0)/hs.length:null}}
+function raceReview(r){
+  const run=merge(runsOn(r.date)); if(!run||!run.splits||!run.splits.length)return '';
+  const rows=r.plan.map(p=>{const a=segActual(run.splits,p.km); if(!a)return '';
+    const pr=paceRange(p.pace), hr=hrRange(p.hr); let pc='',pt='', hc='',ht='';
+    if(pr){ if(a.pace>pr[1]+1){pc='slow';pt='+'+Math.round(a.pace-pr[1])+' s/km slow'} else if(a.pace<pr[0]-1){pc='fast';pt=Math.round(pr[0]-a.pace)+' s/km fast'} else {pc='ok';pt='on plan'} } else {pt='-'}
+    if(hr&&a.hr){ if(a.hr<hr[0]){hc='lo';ht=Math.round(hr[0]-a.hr)+' bpm under'} else if(a.hr>hr[1]){hc='slow';ht=Math.round(a.hr-hr[1])+' bpm over'} else {hc='ok';ht='in range'} }
+    return `<tr><td class="n">${esc(p.km)}</td><td class="n">${esc(p.pace)}</td><td class="n">${pace(a.pace)}</td><td class="n ${pc}">${pt}</td><td class="n">${esc(p.hr)}</td><td class="n">${a.hr?a.hr.toFixed(0):'-'}</td><td class="n ${hc}">${ht}</td></tr>`}).join('');
+  const res=r.result||{};
+  return `<div class="card" style="border-top:3px solid var(--accent)"><p class="eyebrow">Last race · plan vs actual · ${fmtD(r.date)}</p><h2>${esc(r.name)}</h2>
+    <div class="kv">${res.time?`<div><small>Time (${esc(res.note||'')})</small><b>${esc(res.time)}</b></div>`:''}${res.best?`<div><small>${esc(res.bestNote||'Best effort')}</small><b>${esc(res.best)}</b></div>`:''}${res.hr?`<div><small>HR</small><b>${esc(res.hr)}</b></div>`:''}${res.weather?`<div><small>Weather</small><b>${esc(res.weather)}</b></div>`:''}${res.shoes?`<div><small>Shoes</small><b>${esc(res.shoes)}</b></div>`:''}</div>
+    <div class="kv"><div><small>Goal A</small><b>${esc(r.goalA)}</b></div><div><small>Goal B</small><b>${esc(r.goalB)}</b></div></div>
+    <div class="tscroll"><table class="cmp"><tr><th>km</th><th>Plan pace</th><th>Actual</th><th>Pace vs plan</th><th>Plan HR</th><th>Actual HR</th><th>HR vs plan</th></tr>${rows}</table></div>
+    ${r.review?`<p class="eyebrow" style="margin-top:14px">What to improve</p><ul class="lessons">${r.review.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`;
+}
+function bestEfforts(){
+  const B=PLAN.bestEfforts; if(!B)return '';
+  const lab=dt=>{const r=PLAN.races.find(x=>x.date===dt);return r?r.short+' (race)':(B.labels&&B.labels[dt])||'Training run'};
+  const cols=Object.entries(B.items).map(([k,list])=>`<div><p class="eyebrow" style="margin:0">${esc(k)}</p><ol>${list.map(([t,dt])=>{const km={'5K':5,'10K':10,'15K':15,'20K':20,'Half':21.0975}[k];return `<li><b>${hms(t)}</b> <span>${pace(t/km)}/km · ${fmtShort(dt)} · ${esc(lab(dt))}</span></li>`}).join('')}</ol></div>`).join('');
+  return `<div class="card" style="margin-top:16px"><p class="eyebrow">Best efforts · top 5 per distance · updated ${fmtShort(B.updated)}</p><div class="be">${cols}</div><p class="note">${esc(B.source)}.</p></div>`;
+}
 function renderRace(){
-  const races=PLAN.races.map(r=>`<div class="card" style="border-top:3px solid ${r.id==='ems'?'var(--ems)':'var(--sau)'}">
+  const lastRace=PLAN.races.filter(r=>r.date<=TODAY&&runsOn(r.date).length).sort((a,b)=>a.date<b.date?1:-1)[0];
+  const review=lastRace?raceReview(lastRace):'';
+  const ordered=[...PLAN.races.filter(r=>r.date>=TODAY),...PLAN.races.filter(r=>r.date<TODAY).reverse()];
+  const races=ordered.map(r=>`<div class="card" style="border-top:3px solid ${r.id==='ems'?'var(--ems)':r.id==='pocari'?'var(--accent)':'var(--sau)'}">
     <p class="eyebrow">${fmtD(r.date)} · start ${r.start}${r.bib?' · bib '+esc(r.bib):''}</p><h2>${esc(r.name)}</h2><p class="muted small" style="margin:0">${esc(r.role)} · ${esc(r.place)}</p>
     <div class="kv"><div><small>Goal A</small><b>${esc(r.goalA)}</b></div><div><small>Goal B</small><b>${esc(r.goalB)}</b></div></div>
     <div class="tscroll"><table><tr><th>km</th><th>Pace</th><th>HR</th><th>Cue</th></tr>${r.plan.map(p=>`<tr><td class="n">${p.km}</td><td class="n">${p.pace}</td><td class="n">${p.hr}</td><td>${esc(p.cue)}</td></tr>`).join('')}</table></div>
     <p class="why">${esc(r.rule)}</p></div>`).join('');
-  $('#tab-race').innerHTML=`<div class="grid g2 even">${races}</div>
+  $('#tab-race').innerHTML=`${review}${bestEfforts()}<p class="eyebrow" style="margin-top:22px">Race plans</p><div class="grid g2 even">${races}</div>
   <div class="grid g2" style="margin-top:16px">
     <div class="card"><p class="eyebrow">Heart-rate zones · ${esc(PLAN.athlete.zoneSource)}</p><div class="tscroll"><table class="zt"><tr><th>Zone</th><th>bpm</th><th>Use</th></tr>
       ${ZONES.map(z=>`<tr><td><span class="sw" style="background:${zcol[z.z]}"></span>${z.z} ${z.name}</td><td class="n">${z.lo?z.lo+'-'+z.hi:'up to '+z.hi}</td><td>${esc(z.use)}</td></tr>`).join('')}</table></div></div>

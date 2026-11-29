@@ -1,9 +1,9 @@
 {
   "athlete": {
     "name": "Patrick",
-    "lthr": 172,
-    "maxHr": 185,
-    "zoneSource": "Garmin LTHR 172 - single source for every page",
+    "lthr": 173,
+    "maxHr": 189,
+    "zoneSource": "Garmin LTHR 173 / max 189 (Nov 2026) - single source for every page",
     "vdot": 36
   },
   "zones": [
@@ -11,62 +11,62 @@
       "z": "Z1",
       "name": "Recovery",
       "lo": 0,
-      "hi": 135,
+      "hi": 137,
       "use": "Warm-up, recovery runs"
     },
     {
       "z": "Z2",
       "name": "Easy",
-      "lo": 136,
-      "hi": 151,
+      "lo": 138,
+      "hi": 153,
       "use": "Easy and long runs - most of your km"
     },
     {
       "z": "Z3",
       "name": "Aerobic",
-      "lo": 152,
-      "hi": 161,
-      "use": "Grey zone - avoid on easy days"
+      "lo": 154,
+      "hi": 162,
+      "use": "Steady finish of long runs; avoid on easy days"
     },
     {
       "z": "Z4",
       "name": "Threshold",
-      "lo": 162,
-      "hi": 169,
-      "use": "Tempo, threshold reps, 10K cruise"
+      "lo": 163,
+      "hi": 171,
+      "use": "Tempo, threshold reps, HM finish"
     },
     {
       "z": "Z5",
       "name": "Max",
-      "lo": 170,
-      "hi": 185,
-      "use": "10K finish, short reps"
+      "lo": 172,
+      "hi": 189,
+      "use": "4x4 reps, 10K finish"
     }
   ],
   "paces": [
     {
-      "k": "Recovery (HR up to 145)",
+      "k": "Recovery (HR up to 147)",
       "pace": "by HR",
       "kmh": "9.0-9.3",
-      "hr": "up to 145"
+      "hr": "up to 147"
     },
     {
       "k": "Easy (treadmill)",
       "pace": "by HR",
       "kmh": "9.3-9.7 (usual 9.5)",
-      "hr": "136-151"
+      "hr": "138-153"
     },
     {
       "k": "Threshold (Nov 3: 11.0)",
       "pace": "5:27 on belt",
       "kmh": "11.0, adjust to HR",
-      "hr": "162-169"
+      "hr": "163-171"
     },
     {
-      "k": "10K reps",
+      "k": "Norwegian 4x4",
       "pace": "by HR",
-      "kmh": "start 11.4, max 12.0",
-      "hr": "166-175"
+      "kmh": "11.8-12.0 (first 45-60 s at 12.3)",
+      "hr": "164-174 last 3 min"
     },
     {
       "k": "HM pace (sub-2)",
@@ -76,7 +76,7 @@
     },
     {
       "k": "ATM result (Nov 29)",
-      "pace": "5:24",
+      "pace": "5:25 watch",
       "kmh": "race",
       "hr": "157 avg"
     },
@@ -90,10 +90,10 @@
   "baseline": {
     "date": "2026-11-29",
     "name": "ATM BKK 10K",
-    "time": "54:00",
-    "pace": "5:24",
+    "time": "54:38",
+    "pace": "5:25",
     "hr": 157,
-    "note": "Strava best-effort 10K 54:00 (watch 54:38 for 10.09 km). PR by 39 s over Saucony 54:39, at HR 157 vs 169. Negative split (27:18 / 26:56), fastest km last (5:16). Lost about 20 s in the crowd in km 1-2. HR-adjusted fitness about 53:00 10K (VDOT ~37.5)."
+    "note": "Watch 54:38 for 10.09 km, Strava best 10K 54:00. Ties Saucony (official 54:39, Strava best 53:25 on a 10.19 km GPS course) at HR 157 vs 169. Negative split 27:18 / 26:56. HR-adjusted fitness about 53:00 10K (VDOT ~37.5)."
   },
   "races": [
     {
@@ -183,8 +183,8 @@
       "place": "Sanam Luang, Ratchadamnoen Nai Rd (finish Na Phra That Rd)",
       "bib": "",
       "role": "Race 3 - PR attempt after Japan trip (Nov 23-27)",
-      "goalA": "Sub-54:00 (5:24/km) - missed by under 1 s (best effort 54:00)",
-      "goalB": "54:00 ✓ PR (-39 s), at only HR 157 avg",
+      "goalA": "Sub-54:00 (5:24/km) - not met: watch 54:38",
+      "goalB": "Tie with Saucony (54:38 watch vs 54:39 official) - chip time decides; HR 157 vs 169",
       "plan": [
         {
           "km": "1-2",
@@ -211,7 +211,24 @@
           "cue": "Empty it."
         }
       ],
-      "rule": "If sleep and legs are off after Japan, race for B (any PR) and run 5:28 even. GPS reads long on city courses, so pace by clock at the km markers: 27:00 at 5 km. 54:00 is about 5:18/km on the watch."
+      "rule": "If sleep and legs are off after Japan, race for B (any PR) and run 5:28 even. GPS reads long on city courses, so pace by clock at the km markers: 27:00 at 5 km. 54:00 is about 5:18/km on the watch.",
+      "result": {
+        "time": "54:38",
+        "note": "watch, 10.09 km",
+        "best": "54:00",
+        "bestNote": "Strava best 10K inside the run",
+        "hr": "157 avg / 168 max",
+        "weather": "27 C, humidity 64%, no wind",
+        "shoes": "Megablast (new)"
+      },
+      "review": [
+        "Start: km 1-2 averaged 5:39, 7-11 s/km slower than plan in the crowd. About 20 s lost - line up further forward.",
+        "Middle: km 3-7 averaged 5:22, right on plan, but HR 158 was 10-14 bpm under the 168-172 target. You were running tempo, not race effort.",
+        "Km 8-9: 5:26 against a 5:18-5:22 plan, at HR 160. This is where the race was won or lost - HR said push, legs held back.",
+        "Finish: 5:16 for km 10 was the fastest of the race. Kick started too late - start pressing at km 6 next time.",
+        "Form: cadence fell from 170 to 165 in km 8-10. Strides on Fridays and the 4x4s at 12.0 km/h target this.",
+        "Next: for Pocari the HR target (158-166 to km 15) is what you held today. Trust it - today proved that effort is sustainable."
+      ]
     },
     {
       "id": "pocari",
@@ -364,7 +381,7 @@
     {
       "date": "2026-11-29",
       "name": "ATM BKK 10K (done)",
-      "pass": "Done: 54:00 best effort, PR by 39 s at HR 157. B met, A missed by <1 s"
+      "pass": "Done: 54:38 watch (54:00 Strava best) - ties the PR at HR 157 vs 169. A missed, B pending chip time"
     },
     {
       "date": "2026-12-08",
@@ -1502,12 +1519,12 @@
       "name": "Recovery 5km",
       "km": 5,
       "pace": "by HR",
-      "hr": "up to 145",
+      "hr": "up to 147",
       "treadmill": "9.0-9.3 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "4 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "4 km easy: HR 138-153"
       ]
     },
     "2026-12-02": {
@@ -1535,12 +1552,12 @@
       "name": "Easy 6km",
       "km": 6,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "5 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "5 km easy: HR 138-153"
       ]
     },
     "2026-12-05": {
@@ -1558,13 +1575,13 @@
       "name": "Long 10km",
       "km": 10,
       "pace": "by HR",
-      "hr": "136-151, last 2 km 152-161",
+      "hr": "138-153, last 2 km 154-162",
       "treadmill": "9.3-9.6 km/h",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "7 km Z2: HR 136-151",
-        "2 km steady: HR 152-161"
+        "1 km warm-up: HR up to 142",
+        "7 km Z2: HR 138-153",
+        "2 km steady: HR 154-162"
       ],
       "easyKm": 8
     },
@@ -1583,13 +1600,13 @@
       "name": "Norwegian 4x4",
       "km": 8.3,
       "pace": "by HR",
-      "hr": "162-172",
+      "hr": "164-174",
       "treadmill": "reps at 11.8 -> 12.0 km/h, jogs at 8.0 km/h",
-      "why": "HR lags in a 4-min rep: judge it by the last 2 minutes. If HR stays under 162 at 12.0, add 1-2% incline.",
+      "why": "HR lags in a 4-min rep: judge it by the last 2 minutes. If HR stays under 164 at 12.0, add 1-2% incline.",
       "steps": [
-        "2 km warm-up: HR 136-151",
-        "4 x (4 min hard + 3 min jog): first 45-60 s at 12.3, then 12.0. HR 162-172 in the last 2 min",
-        "1.5 km cool-down: HR up to 140"
+        "2 km warm-up: HR 138-153",
+        "4 x (4 min hard + 3 min jog): first 45-60 s at 12.3, then 12.0. HR 164-174 in the last 2 min",
+        "1.5 km cool-down: HR up to 142"
       ],
       "qualKm": 3.2
     },
@@ -1598,12 +1615,12 @@
       "name": "Easy 7km",
       "km": 7,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "6 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "6 km easy: HR 138-153"
       ]
     },
     "2026-12-10": {
@@ -1621,12 +1638,12 @@
       "name": "Easy 8km + strides",
       "km": 8.8,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "7 km easy: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "7 km easy: HR 138-153",
         "4 x 20 s strides, 60 s jog: no HR target"
       ]
     },
@@ -1645,13 +1662,13 @@
       "name": "Long 14km",
       "km": 14,
       "pace": "by HR",
-      "hr": "136-151, last 3 km 152-161",
+      "hr": "138-153, last 3 km 154-162",
       "treadmill": "9.3-9.6 km/h",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "10 km Z2: HR 136-151",
-        "3 km steady: HR 152-161"
+        "1 km warm-up: HR up to 142",
+        "10 km Z2: HR 138-153",
+        "3 km steady: HR 154-162"
       ],
       "easyKm": 11
     },
@@ -1674,9 +1691,9 @@
       "treadmill": "10.6-10.8 km/h (5:40-5:33/km, sub-2 HM pace)",
       "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
       "steps": [
-        "2 km warm-up: HR 136-151",
+        "2 km warm-up: HR 138-153",
         "2 x (4 km HM pace + 2 min jog): HR 158-166",
-        "1 km cool-down: HR up to 140"
+        "1 km cool-down: HR up to 142"
       ],
       "qualKm": 4
     },
@@ -1685,12 +1702,12 @@
       "name": "Easy 7km",
       "km": 7,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "6 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "6 km easy: HR 138-153"
       ]
     },
     "2026-12-17": {
@@ -1708,12 +1725,12 @@
       "name": "Easy 8km + strides",
       "km": 8.8,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "7 km easy: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "7 km easy: HR 138-153",
         "4 x 20 s strides, 60 s jog: no HR target"
       ]
     },
@@ -1732,13 +1749,13 @@
       "name": "Long 16km",
       "km": 16,
       "pace": "by HR",
-      "hr": "136-151, last 3 km 152-161",
+      "hr": "138-153, last 3 km 154-162",
       "treadmill": "9.3-9.6 km/h",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "12 km Z2: HR 136-151",
-        "3 km steady: HR 152-161"
+        "1 km warm-up: HR up to 142",
+        "12 km Z2: HR 138-153",
+        "3 km steady: HR 154-162"
       ],
       "easyKm": 13
     },
@@ -1757,13 +1774,13 @@
       "name": "Threshold 2x3km",
       "km": 10,
       "pace": "by HR",
-      "hr": "162-169",
+      "hr": "163-171",
       "treadmill": "start at 11.0 km/h",
       "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
       "steps": [
-        "2 km warm-up: HR 136-151",
-        "2 x (3 km threshold + 2 min jog): HR 162-169",
-        "1.5 km cool-down: HR up to 140"
+        "2 km warm-up: HR 138-153",
+        "2 x (3 km threshold + 2 min jog): HR 163-171",
+        "1.5 km cool-down: HR up to 142"
       ],
       "qualKm": 6
     },
@@ -1772,12 +1789,12 @@
       "name": "Easy 7km",
       "km": 7,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "6 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "6 km easy: HR 138-153"
       ]
     },
     "2026-12-24": {
@@ -1785,12 +1802,12 @@
       "name": "Easy 5km + Strength A",
       "km": 5,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "Extra run for the 45-50 km weeks. Pure Z2, no strides. If the piriformis complains or legs feel heavy, skip this run first. Strength A after the run, light: goblet squat, split squat, calf raises, 2 sets, 3 reps in reserve.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "4 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "4 km easy: HR 138-153"
       ]
     },
     "2026-12-25": {
@@ -1798,12 +1815,12 @@
       "name": "Easy 7km + strides",
       "km": 7.8,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "6 km easy: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "6 km easy: HR 138-153",
         "4 x 20 s strides, 60 s jog: no HR target"
       ]
     },
@@ -1822,12 +1839,12 @@
       "name": "Long 18km HM finish",
       "km": 18,
       "pace": "by HR / HM 5:38",
-      "hr": "136-151, last 4 km 158-166",
+      "hr": "138-153, last 4 km 158-166",
       "treadmill": "9.3-9.6 km/h",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target. Do the finish outdoors so you practise real road pace.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "13 km Z2: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "13 km Z2: HR 138-153",
         "4 km at sub-2 HM pace, 5:36-5:40/km: HR 158-166"
       ],
       "easyKm": 14
@@ -1851,9 +1868,9 @@
       "treadmill": "10.6-10.8 km/h (5:40-5:33/km, sub-2 HM pace)",
       "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR. Shoe test: wear the Metaspeed Edge so you know how it feels at 5:38/km before Pocari.",
       "steps": [
-        "2 km warm-up: HR 136-151",
+        "2 km warm-up: HR 138-153",
         "3 x (3 km HM pace + 2 min jog): HR 158-166",
-        "1 km cool-down: HR up to 140"
+        "1 km cool-down: HR up to 142"
       ],
       "qualKm": 4
     },
@@ -1862,12 +1879,12 @@
       "name": "Easy 7km",
       "km": 7,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "6 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "6 km easy: HR 138-153"
       ]
     },
     "2026-12-31": {
@@ -1875,12 +1892,12 @@
       "name": "Easy 4km + Strength A",
       "km": 4,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "Peak week (~50 km). Pure Z2, no strides. If the piriformis complains or legs feel heavy, skip this run first. Strength A after the run, light: goblet squat, split squat, calf raises, 2 sets, 3 reps in reserve.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "3 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "3 km easy: HR 138-153"
       ]
     },
     "2027-01-01": {
@@ -1888,12 +1905,12 @@
       "name": "Easy 6km + strides",
       "km": 6.8,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "5 km easy: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "5 km easy: HR 138-153",
         "4 x 20 s strides, 60 s jog: no HR target"
       ]
     },
@@ -1912,12 +1929,12 @@
       "name": "Long 20km",
       "km": 20,
       "pace": "by HR",
-      "hr": "136-151, last 4 km at 5:40 (HR up to 165)",
+      "hr": "138-153, last 4 km at 5:40 (HR up to 165)",
       "treadmill": "9.3-9.6 km/h",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target. Race rehearsal: Metaspeed Edge or Megablast, gel at km 7 and km 14, race-morning breakfast.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "15 km Z2: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "15 km Z2: HR 138-153",
         "4 km at sub-2 HM pace, 5:40/km: HR up to 165"
       ],
       "easyKm": 16
@@ -1937,14 +1954,14 @@
       "name": "Threshold 2x1.6km",
       "km": 7.6,
       "pace": "by HR",
-      "hr": "162-169",
+      "hr": "163-171",
       "treadmill": "start at 11.0 km/h",
       "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
       "steps": [
-        "2 km warm-up: HR 136-151",
-        "2 x (1.6 km threshold + 2 min jog): HR 162-169",
+        "2 km warm-up: HR 138-153",
+        "2 x (1.6 km threshold + 2 min jog): HR 163-171",
         "4 x 20 s strides, 60 s jog: no HR target",
-        "1 km cool-down: HR up to 140"
+        "1 km cool-down: HR up to 142"
       ],
       "qualKm": 4
     },
@@ -1953,12 +1970,12 @@
       "name": "Easy 6km",
       "km": 6,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "5 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "5 km easy: HR 138-153"
       ]
     },
     "2027-01-07": {
@@ -1976,12 +1993,12 @@
       "name": "Easy 6km + strides",
       "km": 6.8,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "5 km easy: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "5 km easy: HR 138-153",
         "4 x 20 s strides, 60 s jog: no HR target"
       ]
     },
@@ -2000,12 +2017,12 @@
       "name": "Long 14km easy",
       "km": 14,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.6 km/h",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "13 km Z2: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "13 km Z2: HR 138-153"
       ],
       "easyKm": 13
     },
@@ -2024,12 +2041,12 @@
       "name": "Easy 5km + strides",
       "km": 5.8,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.3-9.7 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "4 km easy: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "4 km easy: HR 138-153",
         "4 x 20 s strides, 60 s jog: no HR target"
       ]
     },
@@ -2038,12 +2055,12 @@
       "name": "Recovery 4km",
       "km": 4,
       "pace": "by HR",
-      "hr": "up to 145",
+      "hr": "up to 147",
       "treadmill": "9.0-9.3 km/h",
       "why": "",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "3 km easy: HR 136-151"
+        "1 km warm-up: HR up to 142",
+        "3 km easy: HR 138-153"
       ]
     },
     "2027-01-14": {
@@ -2061,12 +2078,12 @@
       "name": "Shakeout + strides",
       "km": 3.8,
       "pace": "by HR",
-      "hr": "136-151",
+      "hr": "138-153",
       "treadmill": "9.0-9.3 km/h",
       "why": "Check the kit pickup date.",
       "steps": [
-        "1 km warm-up: HR up to 140",
-        "2 km easy: HR 136-151",
+        "1 km warm-up: HR up to 142",
+        "2 km easy: HR 138-153",
         "4 x 20 s strides, 60 s jog: no HR target"
       ]
     },
@@ -2089,6 +2106,116 @@
       "treadmill": "",
       "why": "🏁 RACE DAY - Pocari Sweat Run Carnival 2027 · 21K 📍 Huamark Indoor Stadium plaza, Bangkok · Sunday Jan 17, 2027 Order PO27_HNUPN154876 · Paid ✓ · M 30-39 · Shirt XL Reset after ATM Nov 29: 54:00 best-effort 10K at only HR 157 (Saucony 54:39 needed HR 169), so HM fitness is about 1:56-1:58. Target A: 1:57-1:59 (5:33-5:39/km) Target B: Sub-2:00 (5:41/km) Floor: Sub-2:03 if very hot or the hip complains. km 1-3: 5:42-5:46, HR <160 km 4-15: 5:36-5:40, HR 158-166 km 16-19: hold, HR up to 172 km 20-21.1: empty the tank Fuel: gel at km 7 and km 14. Shoes: Metaspeed Edge. WATCH: GPS reads long on city courses, so pace by clock at the km markers: 59:50 at halfway for sub-2:00.",
       "steps": []
+    }
+  },
+  "bestEfforts": {
+    "updated": "2026-11-29",
+    "source": "Strava best efforts (fastest segment inside any run; GPS courses read long, so race efforts can beat official times)",
+    "items": {
+      "5K": [
+        [
+          1582,
+          "2026-10-25"
+        ],
+        [
+          1601,
+          "2026-11-29"
+        ],
+        [
+          1690,
+          "2026-11-25"
+        ],
+        [
+          1717,
+          "2026-10-18"
+        ],
+        [
+          1718,
+          "2026-08-16"
+        ]
+      ],
+      "10K": [
+        [
+          3205,
+          "2026-10-25"
+        ],
+        [
+          3240,
+          "2026-11-29"
+        ],
+        [
+          3553,
+          "2026-08-16"
+        ],
+        [
+          3557,
+          "2026-11-25"
+        ],
+        [
+          3571,
+          "2026-10-18"
+        ]
+      ],
+      "15K": [
+        [
+          5820,
+          "2026-11-15"
+        ],
+        [
+          6298,
+          "2026-11-08"
+        ],
+        [
+          6350,
+          "2026-05-03"
+        ],
+        [
+          7014,
+          "2026-10-04"
+        ],
+        [
+          7037,
+          "2026-08-30"
+        ]
+      ],
+      "20K": [
+        [
+          8197,
+          "2026-11-08"
+        ],
+        [
+          8418,
+          "2026-05-03"
+        ],
+        [
+          9822,
+          "2026-08-30"
+        ],
+        [
+          9856,
+          "2026-08-23"
+        ]
+      ],
+      "Half": [
+        [
+          8640,
+          "2026-11-08"
+        ],
+        [
+          10259,
+          "2026-08-30"
+        ]
+      ]
+    },
+    "labels": {
+      "2026-05-03": "Siriraj HM (race)",
+      "2026-08-16": "ASICS META 10K (race)",
+      "2026-11-25": "Tokyo easy run",
+      "2026-11-15": "15 km long run",
+      "2026-11-08": "22 km long run",
+      "2026-10-04": "18 km long run",
+      "2026-08-30": "22 km long run",
+      "2026-08-23": "20 km long run"
     }
   }
 }
