@@ -69,31 +69,31 @@
       "hr": "166-175"
     },
     {
-      "k": "HM effort",
-      "pace": "5:45-5:55 road",
-      "kmh": "start 10.4",
-      "hr": "160-167"
+      "k": "HM pace (sub-2)",
+      "pace": "5:36-5:40 road",
+      "kmh": "10.6-10.8",
+      "hr": "158-166"
     },
     {
-      "k": "ATM goal, sub-54 (clock)",
+      "k": "ATM result (Nov 29)",
       "pace": "5:24",
       "kmh": "race",
-      "hr": "165-175"
+      "hr": "157 avg"
     },
     {
-      "k": "Pocari goal, sub-2:03 (clock)",
-      "pace": "5:50",
+      "k": "Pocari goal, sub-2:00 (clock)",
+      "pace": "5:38",
       "kmh": "race",
-      "hr": "160-167"
+      "hr": "158-166 to km 15"
     }
   ],
   "baseline": {
-    "date": "2026-10-25",
-    "name": "Saucony BKK10K",
-    "time": "54:39",
-    "pace": "5:28",
-    "hr": 169.3,
-    "note": "PR by 4:36 over Aug 16 (59:15). Fast start 5:10-5:14, fade km 5-7, strong close. VDOT 36. GPS read 10.19 km."
+    "date": "2026-11-29",
+    "name": "ATM BKK 10K",
+    "time": "54:00",
+    "pace": "5:24",
+    "hr": 157,
+    "note": "Strava best-effort 10K 54:00 (watch 54:38 for 10.09 km). PR by 39 s over Saucony 54:39, at HR 157 vs 169. Negative split (27:18 / 26:56), fastest km last (5:16). Lost about 20 s in the crowd in km 1-2. HR-adjusted fitness about 53:00 10K (VDOT ~37.5)."
   },
   "races": [
     {
@@ -183,8 +183,8 @@
       "place": "Sanam Luang, Ratchadamnoen Nai Rd (finish Na Phra That Rd)",
       "bib": "",
       "role": "Race 3 - PR attempt after Japan trip (Nov 23-27)",
-      "goalA": "Sub-54:00 (5:24/km)",
-      "goalB": "Sub-54:39 (any PR)",
+      "goalA": "Sub-54:00 (5:24/km) - missed by under 1 s (best effort 54:00)",
+      "goalB": "54:00 ✓ PR (-39 s), at only HR 157 avg",
       "plan": [
         {
           "km": "1-2",
@@ -222,35 +222,35 @@
       "place": "Huamark Indoor Stadium plaza, Bangkok",
       "bib": "",
       "role": "Half marathon - paid, Block A",
-      "goalA": "Sub-2:03 (5:50/km)",
-      "goalB": "Sub-2:08 (stretch: sub-2:00)",
+      "goalA": "1:57-1:59 (5:33-5:39/km)",
+      "goalB": "Sub-2:00 (5:41/km); floor sub-2:03 if very hot",
       "plan": [
         {
           "km": "1-3",
-          "pace": "5:58-6:02",
+          "pace": "5:42-5:46",
           "hr": "under 160",
-          "cue": "Start at the back of Block A. Let the sub-2:00 runners go."
+          "cue": "Start near the front of Block A. ATM lost 20 s in the crowd; do not repeat it."
         },
         {
           "km": "4-15",
-          "pace": "5:48-5:52",
-          "hr": "160-166",
-          "cue": "Lock in. Gel at km 7 and 14."
+          "pace": "5:36-5:40",
+          "hr": "158-166",
+          "cue": "Lock in. Gel at km 7 and 14. Cadence 168+."
         },
         {
           "km": "16-19",
           "pace": "hold",
-          "hr": "up to 170",
-          "cue": "Hold. Do not chase."
+          "hr": "up to 172",
+          "cue": "Hold the pace, let HR rise."
         },
         {
           "km": "20-21.1",
           "pace": "open",
-          "hr": "170+",
+          "hr": "172+",
           "cue": "Empty the tank."
         }
       ],
-      "rule": "VDOT 36 predicts 2:01, but the only half so far is 2:24. Go for the sub-2:00 stretch only if ATM is under 54:00 and the Dec 31 3x3 km is on pace. Back off at once if sciatic pain appears. Pace by clock at the km markers: 1:01:30 at halfway."
+      "rule": "ATM 54:00 at only HR 157 puts true fitness near a 53:00 10K, so sub-2:00 is the plan, not a stretch. In January heat HR runs higher: pace by clock before km 15, effort after. Back off at once if sciatic pain appears. Halfway: 59:50 for sub-2:00, 58:50 for 1:58. Shoes: Metaspeed Edge."
     }
   ],
   "phases": [
@@ -363,8 +363,8 @@
     },
     {
       "date": "2026-11-29",
-      "name": "ATM BKK 10K",
-      "pass": "Sub-54:00 (A) / any PR under 54:39 (B)"
+      "name": "ATM BKK 10K (done)",
+      "pass": "Done: 54:00 best effort, PR by 39 s at HR 157. B met, A missed by <1 s"
     },
     {
       "date": "2026-12-08",
@@ -373,23 +373,23 @@
     },
     {
       "date": "2026-12-15",
-      "name": "2 x 4 km at HM effort",
-      "pass": "Both reps HR 160-167"
+      "name": "2 x 4 km at sub-2 HM pace",
+      "pass": "Both reps at 10.6-10.8 km/h, HR 158-166"
     },
     {
       "date": "2026-12-29",
-      "name": "3 x 3 km at HM effort",
-      "pass": "All reps HR 160-167, last rep controlled"
+      "name": "3 x 3 km at sub-2 HM pace",
+      "pass": "All reps at 10.6-10.8 km/h, HR 158-166, last rep controlled"
     },
     {
       "date": "2027-01-03",
       "name": "20 km peak long run",
-      "pass": "Z2 for 16 km, last 4 km up to 160, no sciatic pain"
+      "pass": "Z2 for 16 km, last 4 km at 5:40 (HR up to 165), no sciatic pain"
     },
     {
       "date": "2027-01-17",
       "name": "Pocari 21K",
-      "pass": "Sub-2:03 (A) / sub-2:08 (B)"
+      "pass": "1:57-1:59 (A) / sub-2:00 (B)"
     }
   ],
   "sessions": {
@@ -1670,12 +1670,12 @@
       "name": "HM pace 2x4km",
       "km": 11.6,
       "pace": "by HR",
-      "hr": "160-167",
-      "treadmill": "start at 10.4 km/h",
+      "hr": "158-166",
+      "treadmill": "10.6-10.8 km/h (5:40-5:33/km, sub-2 HM pace)",
       "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
       "steps": [
         "2 km warm-up: HR 136-151",
-        "2 x (4 km HM effort + 2 min jog): HR 160-167",
+        "2 x (4 km HM pace + 2 min jog): HR 158-166",
         "1 km cool-down: HR up to 140"
       ],
       "qualKm": 4
@@ -1821,14 +1821,14 @@
       "type": "long",
       "name": "Long 18km HM finish",
       "km": 18,
-      "pace": "by HR / HM 5:50",
-      "hr": "136-151, last 4 km 160-167",
+      "pace": "by HR / HM 5:38",
+      "hr": "136-151, last 4 km 158-166",
       "treadmill": "9.3-9.6 km/h",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target. Do the finish outdoors so you practise real road pace.",
       "steps": [
         "1 km warm-up: HR up to 140",
         "13 km Z2: HR 136-151",
-        "4 km at HM pace, 5:50/km: HR 160-167"
+        "4 km at sub-2 HM pace, 5:36-5:40/km: HR 158-166"
       ],
       "easyKm": 14
     },
@@ -1847,12 +1847,12 @@
       "name": "HM pace 3x3km",
       "km": 12.9,
       "pace": "by HR",
-      "hr": "160-167",
-      "treadmill": "start at 10.4 km/h",
-      "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
+      "hr": "158-166",
+      "treadmill": "10.6-10.8 km/h (5:40-5:33/km, sub-2 HM pace)",
+      "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR. Shoe test: wear the Metaspeed Edge so you know how it feels at 5:38/km before Pocari.",
       "steps": [
         "2 km warm-up: HR 136-151",
-        "3 x (3 km HM effort + 2 min jog): HR 160-167",
+        "3 x (3 km HM pace + 2 min jog): HR 158-166",
         "1 km cool-down: HR up to 140"
       ],
       "qualKm": 4
@@ -1912,13 +1912,13 @@
       "name": "Long 20km",
       "km": 20,
       "pace": "by HR",
-      "hr": "136-151, last 4 km up to 160",
+      "hr": "136-151, last 4 km at 5:40 (HR up to 165)",
       "treadmill": "9.3-9.6 km/h",
-      "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
+      "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target. Race rehearsal: Metaspeed Edge or Megablast, gel at km 7 and km 14, race-morning breakfast.",
       "steps": [
         "1 km warm-up: HR up to 140",
         "15 km Z2: HR 136-151",
-        "4 km steady: HR up to 160"
+        "4 km at sub-2 HM pace, 5:40/km: HR up to 165"
       ],
       "easyKm": 16
     },
@@ -2084,10 +2084,10 @@
       "type": "race",
       "name": "POCARI SWEAT RUN Carnival 2027 - 21K Half Marathon",
       "km": 21.1,
-      "pace": "5:48-5:52",
-      "hr": "160-170",
+      "pace": "5:36-5:40",
+      "hr": "158-166 to km 15, then 170+",
       "treadmill": "",
-      "why": "🏁 RACE DAY - Pocari Sweat Run Carnival 2027 · 21K 📍 Huamark Indoor Stadium plaza, Bangkok · Sunday Jan 17, 2027 Order PO27_HNUPN154876 · Paid ✓ · M 30-39 · Shirt XL VDOT 36 predicts 2:01. Your only half so far is 2:24 (May) and the longest run is 22 km, so: Target A: Sub-2:03 (5:50/km) Stretch: Sub-2:00 (5:41/km), only if ATM up to 54:00 AND the Dec 31 3x3 km is on pace Target B: Sub-2:08 (6:04/km) Reset after ATM Nov 29. Block A is the sub-2:00 block, so start at the back of it. km 1-3: 5:58-6:02, HR <160 km 4-15: 5:48-5:52, HR 160-166 km 16-19: hold, HR up to 170 km 20-21.1: empty the tank Fuel: gel at km 7 and km 14. Back off immediately if sciatic/piriformis pain appears. WATCH: GPS reads long on city courses, so pace by clock at the km markers. Sub-2:03 is 1:01:30 at halfway. The Garmin workout has no alerts: press lap at the finish.",
+      "why": "🏁 RACE DAY - Pocari Sweat Run Carnival 2027 · 21K 📍 Huamark Indoor Stadium plaza, Bangkok · Sunday Jan 17, 2027 Order PO27_HNUPN154876 · Paid ✓ · M 30-39 · Shirt XL Reset after ATM Nov 29: 54:00 best-effort 10K at only HR 157 (Saucony 54:39 needed HR 169), so HM fitness is about 1:56-1:58. Target A: 1:57-1:59 (5:33-5:39/km) Target B: Sub-2:00 (5:41/km) Floor: Sub-2:03 if very hot or the hip complains. km 1-3: 5:42-5:46, HR <160 km 4-15: 5:36-5:40, HR 158-166 km 16-19: hold, HR up to 172 km 20-21.1: empty the tank Fuel: gel at km 7 and km 14. Shoes: Metaspeed Edge. WATCH: GPS reads long on city courses, so pace by clock at the km markers: 59:50 at halfway for sub-2:00.",
       "steps": []
     }
   }
