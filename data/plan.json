@@ -478,7 +478,7 @@
           "km": "4-15",
           "pace": "5:36-5:40",
           "hr": "158-166",
-          "cue": "Lock in. Gel at km 7 and 14. Cadence 168+."
+          "cue": "Lock in. Gel at km 7 and 14. Cadence 168+. KM 10 CHECK (see rule)."
         },
         {
           "km": "16-19",
@@ -493,7 +493,7 @@
           "cue": "Empty the tank."
         }
       ],
-      "rule": "ATM 54:00 at only HR 157 puts true fitness near a 53:00 10K, so sub-2:00 is the plan, not a stretch. In January heat HR runs higher: pace by clock before km 15, effort after. Back off at once if sciatic pain appears. Halfway: 59:50 for sub-2:00, 58:50 for 1:58. Shoes: Metaspeed Edge."
+      "rule": "KM 10 RULE: HR 158 or lower and feeling good -> move to 5:30-5:33 (about 1:56-1:57). HR 163 or higher -> hold 5:38 and protect sub-2. In between -> stay 5:36-5:40. Basis: ATM held 5:22/km at HR 158 for 8 km. ATM 54:00 at only HR 157 puts true fitness near a 53:00 10K, so sub-2:00 is the plan, not a stretch. In January heat HR runs higher: pace by clock before km 15, effort after. Back off at once if sciatic pain appears. Halfway: 59:50 for sub-2:00, 58:50 for 1:58. Shoes: Metaspeed Edge."
     }
   ],
   "phases": [
@@ -2330,7 +2330,7 @@
       "pace": "5:36-5:40",
       "hr": "158-166 to km 15, then 170+",
       "treadmill": "",
-      "why": "🏁 RACE DAY - Pocari Sweat Run Carnival 2027 · 21K 📍 Huamark Indoor Stadium plaza, Bangkok · Sunday Jan 17, 2027 Order PO27_HNUPN154876 · Paid ✓ · M 30-39 · Shirt XL Reset after ATM Nov 29: 54:00 best-effort 10K at only HR 157 (Saucony 54:39 needed HR 169), so HM fitness is about 1:56-1:58. Target A: 1:57-1:59 (5:33-5:39/km) Target B: Sub-2:00 (5:41/km) Floor: Sub-2:03 if very hot or the hip complains. km 1-3: 5:42-5:46, HR <160 km 4-15: 5:36-5:40, HR 158-166 km 16-19: hold, HR up to 172 km 20-21.1: empty the tank Fuel: gel at km 7 and km 14. Shoes: Metaspeed Edge. WATCH: GPS reads long on city courses, so pace by clock at the km markers: 59:50 at halfway for sub-2:00.",
+      "why": "🏁 RACE DAY - Pocari Sweat Run Carnival 2027 · 21K 📍 Huamark Indoor Stadium plaza, Bangkok · Sunday Jan 17, 2027 Order PO27_HNUPN154876 · Paid ✓ · M 30-39 · Shirt XL Reset after ATM Nov 29: 54:00 best-effort 10K at only HR 157 (Saucony 54:39 needed HR 169), so HM fitness is about 1:56-1:58. Target A: 1:57-1:59 (5:33-5:39/km) Target B: Sub-2:00 (5:41/km) Floor: Sub-2:03 if very hot or the hip complains. km 1-3: 5:42-5:46, HR <160 km 4-15: 5:36-5:40, HR 158-166 KM 10 CHECK: HR up to 158 and good -> 5:30-5:33; HR 163+ -> hold 5:38; in between -> 5:36-5:40. km 16-19: hold, HR up to 172 km 20-21.1: empty the tank Fuel: gel at km 7 and km 14. Shoes: Metaspeed Edge. WATCH: GPS reads long on city courses, so pace by clock at the km markers: 59:50 at halfway for sub-2:00.",
       "steps": []
     }
   },
