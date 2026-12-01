@@ -620,14 +620,24 @@
       "pass": "Both reps at 10.6-10.8 km/h, HR 158-166"
     },
     {
+      "date": "2026-12-22",
+      "name": "10K reality check 8x1 km",
+      "pass": "All 8 reps at belt 11.4+ with the last rep controlled (HR up to 170) -> race for 1:57-1:59"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Big block: 7 km at 5:38 mid-run",
+      "pass": "Held 5:36-5:40 for 7 km at HR 158-166, easy finish stayed Z2"
+    },
+    {
       "date": "2026-12-29",
       "name": "3 x 3 km at sub-2 HM pace",
       "pass": "All reps at 10.6-10.8 km/h, HR 158-166, last rep controlled"
     },
     {
       "date": "2027-01-03",
-      "name": "20 km peak long run",
-      "pass": "Z2 for 16 km, last 4 km at 5:40 (HR up to 165), no sciatic pain"
+      "name": "Dress rehearsal: 10 km at 5:36-5:40",
+      "pass": "HR up to 162 -> race for 1:57; HR 163-166 -> sub-2 plan at 5:38 even; no sciatic pain"
     },
     {
       "date": "2027-01-17",
@@ -1997,18 +2007,18 @@
     },
     "2026-12-22": {
       "type": "tempo",
-      "name": "Threshold 2x3km",
-      "km": 10,
-      "pace": "by HR",
-      "hr": "163-171",
-      "treadmill": "start at 11.0 km/h",
-      "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
+      "name": "10K reality check 8x1km",
+      "km": 11.9,
+      "pace": "10K pace 5:15-5:20",
+      "hr": "158-170",
+      "treadmill": "reps at 11.4-11.6 km/h, jogs at 8.0 km/h",
+      "why": "Adapted from the 1% Better Runner sub-2 plan: the half-marathon reality check. PASS: all 8 reps at belt 11.4+ and the last rep still controlled (HR up to 170) -> sub-2 is realistic, go for 1:57-1:59. Struggling by rep 5 -> stay at 5:38-5:40 for Pocari.",
       "steps": [
-        "2 km warm-up: HR 138-153",
-        "2 x (3 km threshold + 2 min jog): HR 163-171",
-        "1.5 km cool-down: HR up to 142"
+        "1.5 km warm-up: HR 138-153",
+        "8 x (1 km at 10K pace + 90 s easy jog): HR up to 170",
+        "1 km cool-down: HR up to 142"
       ],
-      "qualKm": 6
+      "qualKm": 8
     },
     "2026-12-23": {
       "type": "easy",
@@ -2062,18 +2072,19 @@
     },
     "2026-12-27": {
       "type": "long",
-      "name": "Long 18km HM finish",
+      "name": "Long 18km big block",
       "km": 18,
       "pace": "by HR / HM 5:38",
-      "hr": "138-153, last 4 km 158-166",
-      "treadmill": "9.3-9.6 km/h",
-      "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target. Do the finish outdoors so you practise real road pace.",
+      "hr": "138-153, middle 7 km 158-166",
+      "treadmill": "park, easy parts 9.3-9.6 km/h",
+      "why": "Adapted from the 1% Better Runner 'big block': one uncomfortable race pace held in the middle of the run, sandwiched by easy running. Do the HM-pace block outdoors so you practise real road pace. Drink on the move.",
       "steps": [
         "1 km warm-up: HR up to 142",
-        "13 km Z2: HR 138-153",
-        "4 km at sub-2 HM pace, 5:36-5:40/km: HR 158-166"
+        "3 km Z2: HR 138-153",
+        "7 km (about 40 min) at sub-2 HM pace, 5:36-5:40/km: HR 158-166",
+        "7 km Z2: HR 138-153"
       ],
-      "easyKm": 14
+      "easyKm": 4
     },
     "2026-12-28": {
       "type": "strength",
@@ -2152,18 +2163,19 @@
     },
     "2027-01-03": {
       "type": "long",
-      "name": "Long 20km",
-      "km": 20,
-      "pace": "by HR",
-      "hr": "138-153, last 4 km at 5:40 (HR up to 165)",
-      "treadmill": "9.3-9.6 km/h",
-      "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target. Race rehearsal: Metaspeed Edge or Megablast, gel at km 7 and km 14, race-morning breakfast.",
+      "name": "Dress rehearsal 18km",
+      "km": 18,
+      "pace": "HM 5:36-5:40",
+      "hr": "138-153, 10 km at 158-166",
+      "treadmill": "park, race rehearsal",
+      "why": "Adapted from the 1% Better Runner dress rehearsal (13 km at HM pace there, cut to 10 km because this is 2 weeks out). Race kit: Metaspeed Edge, race-morning breakfast, gel at km 7 and km 14 of the run. READING IT: 10 km at 5:38 with HR up to 162 -> race for 1:57. HR 163-166 -> sub-2 plan (5:38 even). HR over 166 or pace slips -> 5:40 and the km-10 rule decides.",
       "steps": [
         "1 km warm-up: HR up to 142",
-        "15 km Z2: HR 138-153",
-        "4 km at sub-2 HM pace, 5:40/km: HR up to 165"
+        "2 km Z2: HR 138-153",
+        "10 km at sub-2 HM pace, 5:36-5:40/km: HR 158-166",
+        "5 km Z2: HR 138-153"
       ],
-      "easyKm": 16
+      "easyKm": 3
     },
     "2027-01-04": {
       "type": "rest",
@@ -2177,19 +2189,18 @@
     },
     "2027-01-05": {
       "type": "tempo",
-      "name": "Threshold 2x1.6km",
-      "km": 7.6,
-      "pace": "by HR",
-      "hr": "163-171",
-      "treadmill": "start at 11.0 km/h",
-      "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
+      "name": "HM pace 30 min",
+      "km": 8.3,
+      "pace": "HM 5:38",
+      "hr": "158-166",
+      "treadmill": "10.6-10.8 km/h (5:40-5:33/km)",
+      "why": "Taper sharpener from the 1% Better Runner plan: race pace, short.",
       "steps": [
         "2 km warm-up: HR 138-153",
-        "2 x (1.6 km threshold + 2 min jog): HR 163-171",
-        "4 x 20 s strides, 60 s jog: no HR target",
+        "30 min at sub-2 HM pace: HR 158-166",
         "1 km cool-down: HR up to 142"
       ],
-      "qualKm": 4
+      "qualKm": 5
     },
     "2027-01-06": {
       "type": "easy",
@@ -2240,17 +2251,17 @@
     },
     "2027-01-10": {
       "type": "long",
-      "name": "Long 14km easy",
-      "km": 14,
-      "pace": "by HR",
-      "hr": "138-153",
-      "treadmill": "9.3-9.6 km/h",
-      "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
+      "name": "Over/unders 12km",
+      "km": 12,
+      "pace": "5:25 / 5:55",
+      "hr": "by pace",
+      "treadmill": "park, pace-led",
+      "why": "Adapted from the 1% Better Runner over/unders: get used to running a bit faster than race pace, then settling. Last long run before Pocari. Stay relaxed; it should feel controlled, not hard.",
       "steps": [
-        "1 km warm-up: HR up to 142",
-        "13 km Z2: HR 138-153"
-      ],
-      "easyKm": 13
+        "2 km warm-up: HR 138-153",
+        "3 x (4 min at 5:20-5:30 + 4 min at 5:50-6:00): no HR target",
+        "about 5.5 km Z2: HR 138-153"
+      ]
     },
     "2027-01-11": {
       "type": "rest",
@@ -2264,16 +2275,17 @@
     },
     "2027-01-12": {
       "type": "easy",
-      "name": "Easy 5km + strides",
+      "name": "Easy + 15 min HM pace",
       "km": 5.8,
-      "pace": "by HR",
-      "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
-      "why": "",
+      "pace": "HM 5:38",
+      "hr": "158-166",
+      "treadmill": "9.5 then 10.6-10.8 km/h",
+      "why": "Last touch of race pace (1% Better Runner taper).",
       "steps": [
-        "1 km warm-up: HR up to 142",
-        "4 km easy: HR 138-153",
-        "4 x 20 s strides, 60 s jog: no HR target"
+        "2 km easy: HR 138-153",
+        "15 min at sub-2 HM pace: HR 158-166",
+        "4 x 20 s strides, 60 s jog: no HR target",
+        "0.5 km cool-down"
       ]
     },
     "2027-01-13": {
