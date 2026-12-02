@@ -47,13 +47,13 @@
     {
       "k": "Recovery (HR up to 147)",
       "pace": "by HR",
-      "kmh": "9.0-9.3",
+      "kmh": "9.0, by HR",
       "hr": "up to 147"
     },
     {
       "k": "Easy (treadmill)",
       "pace": "by HR",
-      "kmh": "9.3-9.7 (usual 9.5)",
+      "kmh": "start 9.2, adjust by HR (aim 140-150)",
       "hr": "138-153"
     },
     {
@@ -71,7 +71,7 @@
     {
       "k": "HM pace (sub-2)",
       "pace": "5:36-5:40 road",
-      "kmh": "10.6-10.8",
+      "kmh": "10.6 at 1% incline (or 10.8-11.0 at 0%)",
       "hr": "158-166"
     },
     {
@@ -1789,8 +1789,8 @@
       "km": 6,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
-      "why": "",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
+      "why": "0% incline today: HR check. At 9.2 you should be back to 140-148 (Dec 1 read 148-154, 2 days after the race).",
       "steps": [
         "1 km warm-up: HR up to 142",
         "5 km easy: HR 138-153"
@@ -1812,7 +1812,7 @@
       "km": 10,
       "pace": "by HR",
       "hr": "138-153, last 2 km 154-162",
-      "treadmill": "9.3-9.6 km/h",
+      "treadmill": "9.2-9.5 km/h by HR",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -1852,8 +1852,8 @@
       "km": 7,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
-      "why": "",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
+      "why": "FIRST INCLINE RUN: 9.2 km/h at 1%. Expect HR 3-5 bpm higher than at 0%. Over 153 -> drop to 9.0. 1% loads calves and Achilles a little more, so note how they feel.",
       "steps": [
         "1 km warm-up: HR up to 142",
         "6 km easy: HR 138-153"
@@ -1875,7 +1875,7 @@
       "km": 8.8,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -1899,7 +1899,7 @@
       "km": 14,
       "pace": "by HR",
       "hr": "138-153, last 3 km 154-162",
-      "treadmill": "9.3-9.6 km/h",
+      "treadmill": "9.2-9.5 km/h by HR",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -1924,7 +1924,7 @@
       "km": 11.6,
       "pace": "by HR",
       "hr": "158-166",
-      "treadmill": "10.6-10.8 km/h (5:40-5:33/km, sub-2 HM pace)",
+      "treadmill": "10.6 km/h at 1% incline (about 5:37/km road, sub-2 HM pace); no incline: 10.8-11.0 at 0%",
       "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR.",
       "steps": [
         "2 km warm-up: HR 138-153",
@@ -1939,7 +1939,7 @@
       "km": 7,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -1962,7 +1962,7 @@
       "km": 8.8,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -1986,7 +1986,7 @@
       "km": 16,
       "pace": "by HR",
       "hr": "138-153, last 3 km 154-162",
-      "treadmill": "9.3-9.6 km/h",
+      "treadmill": "9.2-9.5 km/h by HR",
       "why": "Same workout on the treadmill or in the park. Outdoors, HR runs about 10 bpm higher at the same pace, so slow down to stay on target.",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2026,7 +2026,7 @@
       "km": 7,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2039,7 +2039,7 @@
       "km": 5,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "Extra run for the 45-50 km weeks. Pure Z2, no strides. If the piriformis complains or legs feel heavy, skip this run first. Strength A after the run, light: goblet squat, split squat, calf raises, 2 sets, 3 reps in reserve.",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2052,7 +2052,7 @@
       "km": 7.8,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2076,7 +2076,7 @@
       "km": 18,
       "pace": "by HR / HM 5:38",
       "hr": "138-153, middle 7 km 158-166",
-      "treadmill": "park, easy parts 9.3-9.6 km/h",
+      "treadmill": "park, easy parts 9.2-9.5 km/h by HR",
       "why": "Adapted from the 1% Better Runner 'big block': one uncomfortable race pace held in the middle of the run, sandwiched by easy running. Do the HM-pace block outdoors so you practise real road pace. Drink on the move.",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2102,7 +2102,7 @@
       "km": 12.9,
       "pace": "by HR",
       "hr": "158-166",
-      "treadmill": "10.6-10.8 km/h (5:40-5:33/km, sub-2 HM pace)",
+      "treadmill": "10.6 km/h at 1% incline (about 5:37/km road, sub-2 HM pace); no incline: 10.8-11.0 at 0%",
       "why": "Heart rate decides. The treadmill speed is only a starting point. If you run outdoors, go by HR. Shoe test: wear the Metaspeed Edge so you know how it feels at 5:38/km before Pocari.",
       "steps": [
         "2 km warm-up: HR 138-153",
@@ -2117,7 +2117,7 @@
       "km": 7,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2130,7 +2130,7 @@
       "km": 4,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "Peak week (~50 km). Pure Z2, no strides. If the piriformis complains or legs feel heavy, skip this run first. Strength A after the run, light: goblet squat, split squat, calf raises, 2 sets, 3 reps in reserve.",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2143,7 +2143,7 @@
       "km": 6.8,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2193,7 +2193,7 @@
       "km": 8.3,
       "pace": "HM 5:38",
       "hr": "158-166",
-      "treadmill": "10.6-10.8 km/h (5:40-5:33/km)",
+      "treadmill": "10.6 km/h at 1% incline (about 5:37/km road, sub-2 HM pace); no incline: 10.8-11.0 at 0%",
       "why": "Taper sharpener from the 1% Better Runner plan: race pace, short.",
       "steps": [
         "2 km warm-up: HR 138-153",
@@ -2208,7 +2208,7 @@
       "km": 6,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2231,7 +2231,7 @@
       "km": 6.8,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.3-9.7 km/h",
+      "treadmill": "start 9.2 km/h, adjust by HR (aim 140-150)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2279,7 +2279,7 @@
       "km": 5.8,
       "pace": "HM 5:38",
       "hr": "158-166",
-      "treadmill": "9.5 then 10.6-10.8 km/h",
+      "treadmill": "9.2 easy, then 10.6 km/h at 1% incline",
       "why": "Last touch of race pace (1% Better Runner taper).",
       "steps": [
         "2 km easy: HR 138-153",
@@ -2294,7 +2294,7 @@
       "km": 4,
       "pace": "by HR",
       "hr": "up to 147",
-      "treadmill": "9.0-9.3 km/h",
+      "treadmill": "9.0 km/h, adjust by HR (up to 147)",
       "why": "",
       "steps": [
         "1 km warm-up: HR up to 142",
@@ -2317,7 +2317,7 @@
       "km": 3.8,
       "pace": "by HR",
       "hr": "138-153",
-      "treadmill": "9.0-9.3 km/h",
+      "treadmill": "9.0 km/h, adjust by HR (up to 147)",
       "why": "Check the kit pickup date.",
       "steps": [
         "1 km warm-up: HR up to 142",
