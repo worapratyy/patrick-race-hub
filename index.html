@@ -121,7 +121,8 @@ details[open]>summary .chev{transform:rotate(90deg)}
 .lessons{margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)} .lessons li{margin:5px 0}
 .tmcard{padding:20px}
 .tm-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-.tmq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tmq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
+@media (max-width:480px){.tmcard{padding:16px} .tmq{padding:10px} .tmq-belt b{font-size:24px}}
 .tmq{border:1px solid var(--line);border-top:3px solid var(--tc);border-radius:10px;padding:12px;background:var(--bg)}
 .tmq-h{display:flex;flex-direction:column;margin-bottom:6px} .tmq-h span{font-weight:600;font-size:14px} .tmq-h small{color:var(--ink3);font-size:11px}
 .tmq-belt{display:flex;align-items:baseline;gap:4px;margin:2px 0 8px} .tmq-belt b{font:600 28px var(--mono);letter-spacing:-.03em;color:var(--tc)} .tmq-belt span{color:var(--ink3);font-size:12px}
