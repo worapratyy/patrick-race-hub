@@ -119,6 +119,7 @@ details[open]>summary .chev{transform:rotate(90deg)}
 .be ol{margin:6px 0 0;padding-left:20px;font-size:13px} .be li{margin:3px 0} .be li b{font:500 14px var(--mono)} .be li span{color:var(--ink3);font-size:12px;display:block}
 .be li:first-child b{color:var(--accent)}
 .lessons{margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)} .lessons li{margin:5px 0}
+.tm td,.tm th{padding:5px 7px;text-align:right} .tm td:last-child,.tm th:last-child{text-align:left} .tm-hi td{background:var(--accent-soft)} .tm td.tm-road{font-weight:600}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin-top:8px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 .note{font-size:13px;color:var(--ink2);margin:10px 0 0}
@@ -411,6 +412,16 @@ function weekCard(m,{open=false,past=false}={}){
       ${cur?`<div class="bar wbar"><i style="width:${pct.toFixed(0)}%"></i></div>`:''}</summary>
     <div class="weekbody">${rows}</div></details>`;
 }
+function treadmillCard(){
+  const T=PLAN.treadmillTable; if(!T)return '';
+  const head=T.cols.map(c=>`<th>${c}%</th>`).join('');
+  const rows=T.rows.map(r=>{const m=T.marks[r.kmh.toFixed(1)];
+    return `<tr${m?' class="tm-hi"':''}><td class="n"><b>${r.kmh.toFixed(1)}</b></td><td class="n">${r.belt}</td>${r.eq.map((e,i)=>`<td class="n${i===1?' tm-road':''}">${e}</td>`).join('')}<td class="small">${m?esc(m):''}</td></tr>`}).join('');
+  return `<details class="card" style="margin-bottom:16px"><summary class="eyebrow" style="cursor:pointer;margin:0">Treadmill → road pace chart (km/h · min/km) <span class="chev">›</span></summary>
+    <p class="note" style="margin-top:10px">${esc(T.note)}</p>
+    <div class="tscroll"><table class="tm"><tr><th>Belt km/h</th><th>Belt pace</th>${head}<th>Your use</th></tr>${rows}</table></div>
+    <p class="note">Columns 0–10% = equivalent flat-road pace per km at that incline. Source: <a href="${T.source}" target="_blank" rel="noopener">Hillrunner treadmill pace conversions</a>.</p></details>`;
+}
 function renderPlan(){
   const dates=Object.keys(PLAN.sessions).sort(), curM=monday(TODAY);
   const first=monday(dates[0]), last=monday(dates[dates.length-1]);
@@ -419,7 +430,7 @@ function renderPlan(){
   const pastKm=past.reduce((t,m)=>t+weekData(m).ak,0);
   const pastHtml=past.slice().reverse().map(m=>weekCard(m,{past:true})).join('');
   const futHtml=future.map((m,i)=>weekCard(m,{open:i===0})).join('');
-  $('#tab-plan').innerHTML=`<p class="muted small" style="margin-top:0">Runs are matched from Strava by date. Past weeks are folded away - tap any week to open it, tap a session for its details.</p>
+  $('#tab-plan').innerHTML=`${treadmillCard()}<p class="muted small" style="margin-top:0">Runs are matched from Strava by date. Past weeks are folded away - tap any week to open it, tap a session for its details.</p>
     <p class="eyebrow">Now</p>${weekCard(curM,{open:true})}
     ${futHtml?`<p class="eyebrow" style="margin-top:22px">Coming up</p>${futHtml}`:''}
     ${past.length?`<details class="pastgroup"><summary class="eyebrow">Completed · ${past.length} weeks · ${pastKm.toFixed(0)} km run <span class="chev">›</span></summary>${pastHtml}</details>`:''}`;
