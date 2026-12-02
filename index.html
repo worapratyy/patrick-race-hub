@@ -420,7 +420,7 @@ function treadmillCard(){
   return `<details class="card" style="margin-bottom:16px"><summary class="eyebrow" style="cursor:pointer;margin:0">Treadmill → road pace chart (km/h · min/km) <span class="chev">›</span></summary>
     <p class="note" style="margin-top:10px">${esc(T.note)}</p>
     <div class="tscroll"><table class="tm"><tr><th>Belt km/h</th><th>Belt pace</th>${head}<th>Your use</th></tr>${rows}</table></div>
-    <p class="note">Columns 0–10% = equivalent flat-road pace per km at that incline. Source: <a href="${T.source}" target="_blank" rel="noopener">Hillrunner treadmill pace conversions</a>.</p></details>`;
+    <p class="note">0% and 1% = equivalent flat-road pace per km at that incline. Source: <a href="${T.source}" target="_blank" rel="noopener">Hillrunner treadmill pace conversions</a>.</p></details>`;
 }
 function renderPlan(){
   const dates=Object.keys(PLAN.sessions).sort(), curM=monday(TODAY);
