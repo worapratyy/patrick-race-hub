@@ -121,12 +121,12 @@ details[open]>summary .chev{transform:rotate(90deg)}
 .lessons{margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)} .lessons li{margin:5px 0}
 .tmcard{padding:20px}
 .tm-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-.tmq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
-@media (max-width:480px){.tmcard{padding:16px} .tmq{padding:10px} .tmq-belt b{font-size:20px}}
+.tmq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media (max-width:640px){.tmq-grid{grid-template-columns:repeat(2,1fr)} .tmcard{padding:16px} .tmq{padding:10px} .tmq-belt b{font-size:20px} .tmq-row{flex-direction:column;gap:1px}}
 .tmq{border:1px solid var(--line);border-top:3px solid var(--tc);border-radius:10px;padding:12px;background:var(--bg)}
 .tmq-h{display:flex;flex-direction:column;margin-bottom:6px} .tmq-h span{font-weight:600;font-size:14px} .tmq-h small{color:var(--ink3);font-size:11px}
-.tmq-belt{display:flex;align-items:baseline;gap:4px;margin:2px 0 8px} .tmq-belt b{font:600 24px var(--mono);letter-spacing:-.03em;color:var(--tc)} .tmq-belt span{color:var(--ink3);font-size:12px}
-.tmq-row{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-top:1px dashed var(--line)} .tmq-row span{color:var(--ink2)} .tmq-row b{font:500 13px var(--mono)}
+.tmq-belt{display:flex;align-items:baseline;gap:4px;margin:2px 0 8px} .tmq-belt b{white-space:nowrap;font:600 24px var(--mono);letter-spacing:-.03em;color:var(--tc)} .tmq-belt span{color:var(--ink3);font-size:12px}
+.tmq-row{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-top:1px dashed var(--line)} .tmq-row span{color:var(--ink2)} .tmq-row b{font:500 13px var(--mono);white-space:nowrap}
 .tmq-row.hi b{color:var(--ink);font-weight:700} .tmq-row.hi span{color:var(--ink)}
 .tm-more{margin-top:14px;border-top:1px solid var(--line);padding-top:10px} .tm-more>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink2)}
 .tm-more>summary::-webkit-details-marker{display:none} .tm-more[open] .chev{transform:rotate(90deg)}
