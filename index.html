@@ -122,10 +122,10 @@ details[open]>summary .chev{transform:rotate(90deg)}
 .tmcard{padding:20px}
 .tm-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .tmq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
-@media (max-width:480px){.tmcard{padding:16px} .tmq{padding:10px} .tmq-belt b{font-size:24px}}
+@media (max-width:480px){.tmcard{padding:16px} .tmq{padding:10px} .tmq-belt b{font-size:20px}}
 .tmq{border:1px solid var(--line);border-top:3px solid var(--tc);border-radius:10px;padding:12px;background:var(--bg)}
 .tmq-h{display:flex;flex-direction:column;margin-bottom:6px} .tmq-h span{font-weight:600;font-size:14px} .tmq-h small{color:var(--ink3);font-size:11px}
-.tmq-belt{display:flex;align-items:baseline;gap:4px;margin:2px 0 8px} .tmq-belt b{font:600 28px var(--mono);letter-spacing:-.03em;color:var(--tc)} .tmq-belt span{color:var(--ink3);font-size:12px}
+.tmq-belt{display:flex;align-items:baseline;gap:4px;margin:2px 0 8px} .tmq-belt b{font:600 24px var(--mono);letter-spacing:-.03em;color:var(--tc)} .tmq-belt span{color:var(--ink3);font-size:12px}
 .tmq-row{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;border-top:1px dashed var(--line)} .tmq-row span{color:var(--ink2)} .tmq-row b{font:500 13px var(--mono)}
 .tmq-row.hi b{color:var(--ink);font-weight:700} .tmq-row.hi span{color:var(--ink)}
 .tm-more{margin-top:14px;border-top:1px solid var(--line);padding-top:10px} .tm-more>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink2)}
@@ -430,13 +430,14 @@ function treadmillCard(){
   const T=PLAN.treadmillTable; if(!T)return '';
   const cat=m=>!m?null:/recovery/i.test(m)?{c:'var(--z1)',k:'Recovery'}:/easy/i.test(m)?{c:'var(--z2)',k:'Easy'}:/hm/i.test(m)?{c:'var(--z3)',k:'HM pace'}:/threshold/i.test(m)?{c:'var(--z4)',k:'Threshold'}:{c:'var(--z5)',k:'Fast'};
   const row=k=>T.rows.find(r=>r.kmh.toFixed(1)===k);
-  const picks=[['9.5','Easy','Wed · Thu · Fri'],['10.6','HM pace','Sub-2 sessions'],['11.0','Threshold','Tempo reps'],['11.5','10K pace','Reality check'],['12.0','4×4','VO2 reps']];
-  const cards=picks.map(([k,t,w])=>{const r=row(k);if(!r)return '';const c=cat(T.marks[k]);
+  const picks=[['8.5','8.8','Recovery','HR ≤147'],['9.0','9.2','Easy','Start 9.0 · HR 140–150'],['10.6',null,'HM pace','at 1% incline'],['11.0',null,'Threshold','Tempo reps'],['11.5',null,'10K pace','Reality check'],['12.0',null,'4×4','VO2 reps']];
+  const rg=(a,b)=>b&&b!==a?`${a}–${b}`:a;
+  const cards=picks.map(([k,k2,t,w])=>{const r=row(k),r2=k2?row(k2):null;if(!r)return '';const c=cat(T.marks[k]);
     return `<div class="tmq" style="--tc:${c.c}"><div class="tmq-h"><span>${t}</span><small>${w}</small></div>
-      <div class="tmq-belt"><b>${k}</b><span>km/h</span></div>
-      <div class="tmq-row"><span>Belt</span><b>${r.belt}</b></div>
-      <div class="tmq-row"><span>Road @ 0%</span><b>${r.eq[0]}</b></div>
-      <div class="tmq-row hi"><span>Road @ 1%</span><b>${r.eq[1]}</b></div></div>`}).join('');
+      <div class="tmq-belt"><b>${k2?k+'–'+k2:k}</b><span>km/h</span></div>
+      <div class="tmq-row"><span>Belt</span><b>${rg(r.belt,r2&&r2.belt)}</b></div>
+      <div class="tmq-row"><span>Road @ 0%</span><b>${rg(r.eq[0],r2&&r2.eq[0])}</b></div>
+      <div class="tmq-row hi"><span>Road @ 1%</span><b>${rg(r.eq[1],r2&&r2.eq[1])}</b></div></div>`}).join('');
   const rows=T.rows.map(r=>{const k=r.kmh.toFixed(1),m=T.marks[k],c=cat(m);
     return `<tr class="${m?'on':'off'}"><td><span class="tmbar" style="background:${c?c.c:'transparent'}"></span><b class="mono">${k}</b></td><td class="n">${r.belt}</td><td class="n">${r.eq[0]}</td><td class="n road">${r.eq[1]}</td><td>${m?`<span class="tmtag" style="--tc:${c.c}">${esc(m)}</span>`:''}</td></tr>`}).join('');
   return `<div class="card tmcard" style="margin-bottom:16px">
