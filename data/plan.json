@@ -1844,7 +1844,12 @@
         "4 x (4 min hard + 3 min jog): first 45-60 s at 12.3, then 12.0. HR 164-174 in the last 2 min",
         "1.5 km cool-down: HR up to 142"
       ],
-      "qualKm": 3.2
+      "qualKm": 3.2,
+      "verdict": {
+        "cls": "p-warn",
+        "label": "Partial",
+        "detail": "Reps at belt 11.5 (plan 11.8-12.0): last-3-min HR 154-159, peak 164, below the 164-174 target. Next 4x4 at 12.0 or 11.5 on 1%."
+      }
     },
     "2026-12-09": {
       "type": "easy",
@@ -2018,7 +2023,12 @@
         "8 x (1 km at 10K pace + 90 s easy jog): HR up to 170",
         "1 km cool-down: HR up to 142"
       ],
-      "qualKm": 8
+      "qualKm": 8,
+      "verdict": {
+        "cls": "p-ok",
+        "label": "Passed",
+        "detail": "Reality check PASS: 7 reps at belt 11.4-11.6 (about 8.1 km at 10K pace on the belt), rep HR flat at 155-158, peak 164. Race for 1:57-1:59."
+      }
     },
     "2026-12-23": {
       "type": "easy",

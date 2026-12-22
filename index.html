@@ -237,10 +237,12 @@ function verdict(date){
     if(evalHr<=cap+4)return {cls:'p-warn',label:'Slightly hot',detail:evalHr.toFixed(0)+' bpm '+scope+' - just over the '+cap+' cap. Slow the pace 10-15 s/km next time.'+dtxt};
     return {cls:'p-bad',label:'Too hard',detail:evalHr.toFixed(0)+' bpm '+scope+' is Z3. This easy day became a medium-hard day, which eats into the next quality session.'+dtxt};
   }
+  if(s&&s.verdict)return s.verdict; // coach's call from the run log (Garmin laps + belt speeds) beats the km-split estimate
   if(t==='tempo'){
-    const q=(r.splits||[]).filter(x=>x.hr>=160&&x.dist>=0.5).length; const need=s.qualKm||3;
-    const d='Km splits with HR 160+: '+q+' of '+need+' planned quality km. Km splits blur rep pace - use laps in the Garmin workout for exact reps.';
-    if(q>=need)return {cls:'p-ok',label:'Quality hit',detail:d};
+    const floor=ZONES[2].lo; // Z3 floor: Patrick's real tempo / 10K HR sits at 155-158
+    const q=(r.splits||[]).filter(x=>x.hr>=floor&&x.dist>=0.5).length; const need=s.qualKm||3;
+    const d='Km splits at HR '+floor+'+: '+q+' of '+need+' planned quality km. Km splits mix reps and jogs, and the watch reads treadmill distance about 12% short, so this is an estimate.';
+    if(q>=Math.round(need*0.75))return {cls:'p-ok',label:'Quality hit',detail:d};
     if(q>=Math.ceil(need/2))return {cls:'p-warn',label:'Partial',detail:d};
     return {cls:'p-bad',label:'Quality missed',detail:d};
   }
