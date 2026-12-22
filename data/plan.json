@@ -1602,7 +1602,12 @@
         "4 x (4 min hard + 3 min jog or walk): HR 167-176, jog at 7.5-8.5 km/h",
         "1.5 km cool-down: no HR target"
       ],
-      "qualKm": 3
+      "qualKm": 3,
+      "verdict": {
+        "cls": "p-warn",
+        "label": "Partial",
+        "detail": "4x4 at belt 11.0-11.5 (plan 11.6-12.0): rep HR 151-161, peak 165, below the 167-176 target. Fixed on Dec 8 with faster belt speeds."
+      }
     },
     "2026-11-18": {
       "type": "rest",
